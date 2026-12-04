@@ -17,7 +17,7 @@
   ],
   "sideEffects": false,
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "node scripts/build.mjs && esbuild src/index.js --bundle --format=esm --minify --legal-comments=eof --outfile=dist/relate-retool.js",
     "test": "node scripts/build.mjs && node --test test/node.test.mjs",
     "sandbox": "node test/sandbox/server.mjs"
   },

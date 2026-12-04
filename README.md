@@ -71,3 +71,9 @@ To upgrade Relate: bump `@relate/relate-wasm` in `package.json`, `npm install`, 
 `scripts/build.mjs` fails loudly if the upstream glue changes shape.
 
 Relate is Apache-2.0; `src/vendor/` and `src/generated/` are derived from it.
+
+## Without npm: paste-in files
+
+`npm run build` also writes a single self-contained file, `dist/relate-retool.js` (~3.4 MB, no imports),
+plus `dist/relate-retool.d.ts` for TypeScript. Put both next to your component and import with
+`from './relate-retool'`; `examples/retool-ccl/RelateGraph.tsx` already does.

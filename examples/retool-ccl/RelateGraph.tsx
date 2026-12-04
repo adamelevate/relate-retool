@@ -1,4 +1,4 @@
-// Example Retool custom component (custom component library, `npx retool-ccl`).
+// Example Retool custom component. Put relate-retool.js (+ .d.ts) from dist/ in the same folder.
 // Export it from your library's src/index.tsx:  export { RelateGraph } from './RelateGraph'
 //
 // Inputs (set from the Retool inspector / other components):
@@ -9,7 +9,7 @@
 //   rows, columns, error
 import React, { useEffect, useRef, useState, type FC } from 'react';
 import { Retool } from '@tryretool/custom-component-support';
-import { createRelate, RelateCspError, type RelateClient } from 'relate-retool';
+import { createRelate, RelateCspError, type RelateClient } from './relate-retool';
 
 export const RelateGraph: FC = () => {
   const [seedScript] = Retool.useStateString({ name: 'seedScript', initialValue: '' });

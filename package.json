@@ -1,0 +1,28 @@
+{
+  "name": "relate-retool",
+  "version": "1.5.0",
+  "description": "Relate graph database (WASM) repackaged for Retool's React app builder: one self-contained module, inlined wasm, in-memory only",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test test/node.test.mjs",
+    "sandbox": "node test/sandbox/server.mjs"
+  },
+  "devDependencies": {
+    "@relate/relate-wasm": "1.5.0",
+    "esbuild": "^0.25.12"
+  }
+}
